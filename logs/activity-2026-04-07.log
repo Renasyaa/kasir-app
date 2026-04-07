@@ -1,0 +1,14 @@
+{"ts":"2026-04-07T14:19:34+07:00","action":"db_connect_ok","user_id":null,"ip":"::1","data":{"host":"localhost","db":"aplikasi_kasir"}}
+{"ts":"2026-04-07T14:19:34+07:00","action":"ensure_auto_increment","user_id":null,"ip":"::1","data":{"table":"admin","column":"id_admin"}}
+{"ts":"2026-04-07T14:19:35+07:00","action":"ensure_auto_increment","user_id":null,"ip":"::1","data":{"table":"barang","column":"id_barang"}}
+{"ts":"2026-04-07T14:19:35+07:00","action":"ensure_auto_increment","user_id":null,"ip":"::1","data":{"table":"pelanggan","column":"id_pelanggan"}}
+{"ts":"2026-04-07T14:19:35+07:00","action":"db_connect_ok","user_id":null,"ip":"::1","data":{"host":"localhost","db":"aplikasi_kasir"}}
+{"ts":"2026-04-07T14:19:35+07:00","action":"db_connect_ok","user_id":null,"ip":"::1","data":{"host":"localhost","db":"aplikasi_kasir"}}
+{"ts":"2026-04-07T14:19:35+07:00","action":"db_connect_ok","user_id":null,"ip":"::1","data":{"host":"localhost","db":"aplikasi_kasir"}}
+{"ts":"2026-04-07T14:19:35+07:00","action":"db_connect_ok","user_id":null,"ip":"::1","data":{"host":"localhost","db":"aplikasi_kasir"}}
+{"ts":"2026-04-07T14:19:35+07:00","action":"db_connect_ok","user_id":null,"ip":"::1","data":{"host":"localhost","db":"aplikasi_kasir"}}
+{"ts":"2026-04-07T14:19:35+07:00","action":"db_connect_ok","user_id":null,"ip":"::1","data":{"host":"localhost","db":"aplikasi_kasir"}}
+{"ts":"2026-04-07T14:19:35+07:00","action":"db_connect_ok","user_id":null,"ip":"::1","data":{"host":"localhost","db":"aplikasi_kasir"}}
+{"ts":"2026-04-07T14:19:35+07:00","action":"db_connect_ok","user_id":null,"ip":"::1","data":{"host":"localhost","db":"aplikasi_kasir"}}
+{"ts":"2026-04-07T14:19:35+07:00","action":"db_connect_ok","user_id":null,"ip":"::1","data":{"host":"localhost","db":"aplikasi_kasir"}}
+{"ts":"2026-04-07T14:19:35+07:00","action":"db_connect_ok","user_id":null,"ip":"::1","data":{"host":"localhost","db":"aplikasi_kasir"}}
